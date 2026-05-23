@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>我的第一個 AI 小網站</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">AI Website Starter</p>
+          <h1 id="page-title">我的第一個 AI 小網站</h1>
+          <p class="intro">網站就像一本可以互動的線上小書。你可以放上文字、按鈕、顏色，還可以讓畫面聽你的指令改變。</p>
+        </div>
+        <div class="hero-preview" aria-label="網站預覽圖">
+          <div class="mini-window">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="mini-screen">
+            <div class="mini-title"></div>
+            <div class="mini-line short"></div>
+            <div class="mini-line"></div>
+            <button type="button">Click</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-grid" aria-label="互動體驗">
+        <article class="lesson-card">
+          <div class="card-number">1</div>
+          <h2>換一種心情</h2>
+          <p>按下按鈕，看看網站可以立刻變成不同的顏色。</p>
+          <div class="theme-buttons" aria-label="主題顏色">
+            <button class="swatch sky" type="button" data-theme="sky" aria-label="天空藍主題"></button>
+            <button class="swatch peach" type="button" data-theme="peach" aria-label="蜜桃粉主題"></button>
+            <button class="swatch mint" type="button" data-theme="mint" aria-label="薄荷綠主題"></button>
+          </div>
+        </article>
+
+        <article class="lesson-card">
+          <div class="card-number">2</div>
+          <h2>讓網站認識你</h2>
+          <p>輸入名字，網站就會產生一段歡迎你的文字。</p>
+          <label class="name-label" for="visitor-name">你的名字</label>
+          <div class="name-row">
+            <input id="visitor-name" type="text" maxlength="12" placeholder="例如：小晴">
+            <button id="welcome-button" type="button">產生歡迎語</button>
+          </div>
+          <p id="welcome-message" class="result-text" aria-live="polite">歡迎語會出現在這裡。</p>
+        </article>
+
+        <article class="lesson-card">
+          <div class="card-number">3</div>
+          <h2>試試 AI 小任務</h2>
+          <p>按一下，看看可以請 AI 幫忙想哪些網站內容。</p>
+          <button id="idea-button" class="primary-action" type="button">給我一個 AI 小任務</button>
+          <p id="idea-message" class="result-text" aria-live="polite">任務會出現在這裡。</p>
+        </article>
+      </section>
+
+      <section class="practice-band" aria-labelledby="practice-title">
+        <h2 id="practice-title">下一步可以改什麼？</h2>
+        <div class="practice-list">
+          <p><strong>文字：</strong>把標題改成自己的名字。</p>
+          <p><strong>顏色：</strong>試著換掉按鈕和背景色。</p>
+          <p><strong>內容：</strong>新增一張圖片或一段自我介紹。</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
